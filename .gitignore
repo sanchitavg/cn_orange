@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs (optional)
+*.log
+packet_log.txt
+
+# OS files
+.DS_Store
+
+# Temporary files
+*.swp
+
+# Mininet / system junk (just in case)
+*.out
